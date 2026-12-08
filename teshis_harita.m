@@ -1,7 +1,3 @@
-%% =========================================================
-%  TESHIS: BELIRLI BIR HARITADA ORTA ARACIN 4 KOMBINASYONU
-%  Hangi hedefin neden atlandigini (yol yok / sikisma) gosterir.
-%% =========================================================
 clear; clc; close all;
 kok = fileparts(mfilename('fullpath'));
 addpath(fullfile(kok,'ayarlar'), fullfile(kok,'ortam'), fullfile(kok,'planlayici'), ...
