@@ -1,10 +1,3 @@
-%% =========================================================
-%  ASAMA 3 TESTI: PURE PURSUIT ve MPC (ENGELSIZ REFERANS YOL)
-%  - Planlayici ciktisina benzeyen keskin koseli bir yol takip edilir
-%  - 2 kontrolcu x 2 arac sinifi
-%  - Metrikler: RMSE/MAX e_y, boyutsuz e_y/W, RMSE e_psi, kontrol eforu,
-%    gorev suresi, kontrolcu hesap suresi
-%% =========================================================
 clear; clc; close all;
 kok = fileparts(mfilename('fullpath'));
 addpath(fullfile(kok,'ayarlar'), fullfile(kok,'kontrol'), fullfile(kok,'model'));
