@@ -1,6 +1,0 @@
-*.asv
-*.mat
-sonuclar/
-__pycache__/
-*.png
-!docs/*.png
