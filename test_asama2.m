@@ -1,10 +1,3 @@
-%% =========================================================
-%  ASAMA 2 TESTI: RRT* ve D* LITE (STATIK HARITA)
-%  - Iki planlayici ayni haritada baslangic -> H1 -> ... -> H8 gorevini planlar
-%  - Harita tamamen biliniyor (statik test). LiDAR ile kesif Asama 4'te.
-%  - RRT*'in rastgeleligi 5 farkli tohumla olculur
-%  - D* Lite'in artimli guncellemesi sifirdan planlamayla karsilastirilir
-%% =========================================================
 clear; clc; close all;
 kok = fileparts(mfilename('fullpath'));
 addpath(fullfile(kok,'ayarlar'), fullfile(kok,'ortam'), fullfile(kok,'planlayici'), fullfile(kok,'testler'));
