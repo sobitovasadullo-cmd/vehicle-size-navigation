@@ -1,9 +1,3 @@
-%% =========================================================
-%  ASAMA 4 TESTI: TAM GOREV SIMULASYONU (BILINMEYEN HARITA)
-%  - Robot haritayi bilmeden baslar, LiDAR ile engelleri kesfeder
-%  - Yol kesildiginde yeniden planlar (her iki planlayici icin ayni kural)
-%  - 2 planlayici x 2 kontrolcu x 2 arac = 8 kosu, ayni harita (orta, tohum 1)
-%% =========================================================
 clear; clc; close all;
 kok = fileparts(mfilename('fullpath'));
 addpath(fullfile(kok,'ayarlar'), fullfile(kok,'ortam'), fullfile(kok,'planlayici'), ...
