@@ -1,8 +1,3 @@
-%% =========================================================
-%  ASAMA 1 TESTI: ARAC PARAMETRELERI + 50x50 m ORTAM URETECI
-%  Uc yogunluk seviyesi icin harita uretir, iki arac sinifi icin
-%  erisilebilirligi olcer ve haritalari cizer.
-%% =========================================================
 clear; clc; close all;
 kok = fileparts(mfilename('fullpath'));
 addpath(fullfile(kok,'ayarlar'), fullfile(kok,'ortam'));
